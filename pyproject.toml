@@ -1,0 +1,16 @@
+[project]
+name = "coder"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "dotenv>=0.9.9",
+    "ipykernel>=7.1.0",
+    "langchain>=1.2.0",
+    "langchain-openai>=1.1.6",
+    "langgraph>=1.0.5",
+    "logly>=0.1.6",
+    "pip>=25.3",
+    "ruff>=0.14.10",
+]

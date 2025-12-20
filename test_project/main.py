@@ -1,0 +1,19 @@
+# File which changed by MAS
+import os
+import logging
+
+logging.basicConfig(level=logging.INFO)
+
+
+def main() -> list[str]:
+    logging.info("Starting main function")
+    current_dir = os.getcwd()
+    logging.info(f"Current directory: {current_dir}")
+    
+    result = os.listdir(".")
+    logging.info(f"Found {len(result)} items")
+    return result
+
+
+if __name__ == "__main__":
+    main()
