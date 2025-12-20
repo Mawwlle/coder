@@ -1,4 +1,5 @@
 # File which changed by MAS
+# Task: Добавь логирование в функцию main в app/main.py
 import os
 import logging
 
