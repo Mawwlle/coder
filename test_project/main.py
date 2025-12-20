@@ -17,3 +17,10 @@ def main() -> list[str]:
 
 if __name__ == "__main__":
     main()
+
+
+# Исходный файл
+# import os
+ 
+# def main() -> list[str]:    
+#   return os.listdir(".")
